@@ -1,0 +1,22 @@
+{
+  "id": "welfare-hub-deveco",
+  "name": "AI 福利社 · DevEco Code",
+  "description": "接入 DevEco Code（华为 codeGenie MaaS）的模型额度：粘贴 JWT 自动续期（配本机登录助手一键取令牌并复制）、粘贴 AccessToken、导入凭据文件（JSON / 密文配置包），添加账号后自动获取模型并展示每日 Token 额度。",
+  "version": "0.1.0",
+  "protocol": 1,
+  "license": "AGPL-3.0-only",
+  "provider_category": "agent",
+  "providers": [
+    {
+      "id": "deveco",
+      "label": "DevEco Code",
+      "order": 43,
+      "default_enabled": true
+    }
+  ],
+  "entry": {
+    "wasm32-unknown-unknown": "welfare-hub-deveco.wasm"
+  },
+  "icons": "assets",
+  "homepage": "https://github.com/Zeq-Liu/welfare-hub-deveco"
+}
